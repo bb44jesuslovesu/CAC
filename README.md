@@ -35,7 +35,7 @@ For Instagram, use a public Reel or post URL. YouTube embeds should use an embed
 
 Do not publish private student details, application information, or photos without permission.
 
-The founder story identifies Bianca Verri and co-founder Alyssa Neuber, noting that Alyssa is not involved in CAC’s current work. It also acknowledges Dr. Gilbert. Update that copy in `SITE.story` if details change.
+The founder story identifies Bianca Verri, co-founder Alyssa Neuber, and Gabriela Guerra, who served as vice president throughout their four years at DDCUS. It describes their graduation, passing leadership to the next generation, and Bianca’s work to grow CAC into a foundation.
 
 ## Forms and important limitations
 
