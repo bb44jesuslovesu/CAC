@@ -54,6 +54,67 @@ const SITE={
   ["4 · Plan for college-level study","Review workload, transportation, books or fees, and where to get academic support before classes begin."]
  ],
  dualEnrollmentLinks:[["Florida Department of Education: Dual Enrollment","https://www.fldoe.org/schools/higher-ed/fl-college-system/dual-enrollment.stml"],["FloridaShines","https://www.floridashines.org/"]],
+ ibGoldenScholars:{
+  overview:"The IB Golden Scholars program at Downtown Doral Charter Upper School combines the IB Diploma Programme with Miami Dade College dual-enrollment courses. Students can work toward an Associate in Arts (AA) degree; their counselor creates an individual course plan based on IB subject choices.",
+  benefits:"The handbook describes the AA as approximately 60 transferable college credits and notes that completing it may provide admission to a Florida public university. Confirm current transfer, admission, and credit policies with MDC and your counselor.",
+  entrance:["3.0 unweighted GPA.","At least Algebra 1 and one high-school science course completed in middle school; Level 3–5 on state assessments.","Demonstrated college readiness, including a communication-skills assessment."],
+  required:["SLS 1510: Preparing for Student Success","SPC 1017: Introduction to Communication","Humanities Group 1 and Group 2","Math Group 1","CGS 1060C: Introduction to Computer Technology & Applications"],
+  remain:["Maintain a 3.0 unweighted GPA in both high school and MDC coursework.","Earn at least a C in each MDC course.","Earn Level 3–5 on state assessments.","Pass the college proficiency exam before continuing in the sequence where required."],
+  source:"Course sequences summarized from the IB Golden Scholars Program Handbook provided by the family. Course availability, equivalencies, IB exam scores, and degree requirements can change; confirm an individual plan with the IB counselor."
+ },
+ aaSequenceCommon:{
+  grade9:[
+   ["Annual","AP Human Geography","3","GEO 2420; IB DP eligibility course. Handbook says a score of 3 or higher is needed for credit."],
+   ["Annual","AP Spanish Language","8","SPN 2220 & SPN 2221; handbook says a score of 4 or higher is needed for credit."],
+   ["Spring","SLS 1510: Preparing for Student Success","3","First Year Experience and pathway elective; IB-track eligibility applies."],
+   ["Summer A","CGS 1060C: Computer Technology & Applications","3","Computer competency and pathway elective."]
+  ],
+  grade10:[
+   ["Annual","AP World History","3","WOH 2022; handbook says a score of 3 or higher is needed for credit."],
+   ["Annual","AP Spanish Literature","8","SPW 2010 & SPW 2020; handbook says a score of 4 or higher is needed for credit."],
+   ["Fall","MUL 2380","3","Humanities requirement."],
+   ["Spring","STA 2023","3","Mathematics requirement; handbook notes AP Statistics or AP Pre-Calculus score of 3+ may substitute."],
+   ["Summer A","POS 2041","3","Civic literacy and social sciences; FCLE is also required in grade 12."],
+   ["Summer A","SPC 2608","3","Oral communications requirement."]
+  ],
+  grade11to12Common:[
+   ["Summer A","General Education Elective","6","Portuguese DP students should consult the counselor."]
+  ]
+ },
+ aaPathways:[
+  {id:"stem",name:"STEM",grade9:["Summer A","MUL 1010","3","Humanities requirement."],grade10:["General Education Elective","3","BIO, PHY, or CHEM depending on IB DP enrollment, or PSY 2012."],upperTotal:23,upper:[
+   ["Annual","IB Biology SL","4","BSC 1005 & BSC 1005L; handbook says IB score 4+ for credit."],
+   ["Annual","IB Physics SL or IB Chemistry SL","4","CHM 1020 & CHM 1020L; handbook says IB score 4+ for credit."],
+   ["Annual","IB History of the Americas HL","3","WHO 2030+; handbook says IB score 4+ for credit."],
+   ["Annual","IB English A: Language and Literature","3","ENC 1101; handbook says IB score 4+ for credit."],
+   ["Annual","IB Spanish: Language B or IB Portuguese: Language B","N/A or 8","Spanish is met by AP Spanish Language; Portuguese option requires 8 Portuguese elective credits and an IB score of 5+."],
+   ["Annual","IB Math Analysis and Approaches SL","3","MAC 1105; handbook says IB score 4+ for credit."]
+  ]},
+  {id:"pre-law",name:"Pre-Law",grade9:["Summer A","EVR 1001","3","Natural sciences requirement."],grade10:["PHI 1100","3","General education elective."],upperTotal:22,upper:[
+   ["Annual","IB Environmental SL","4","EVR 1001 & EVR 1001L; handbook says IB score 4+ for credit."],
+   ["Annual","IB Philosophy SL","3","PHI 2010C; humanities and elective requirement; handbook says IB score 4+ for credit."],
+   ["Annual","IB History of the Americas HL","3","WHO 2030+; handbook says IB score 4+ for credit."],
+   ["Annual","IB English A: Language and Literature","3","ENC 1101; handbook says IB score 4+ for credit."],
+   ["Annual","IB Spanish: Language B or IB Portuguese: Language B","N/A or 8","Spanish is met by AP Spanish Language; Portuguese option requires 8 Portuguese elective credits and an IB score of 5+."],
+   ["Annual","IB Math Analysis and Interpretations SL","3","MAC 1105; handbook says IB score 4+ for credit."]
+  ]},
+  {id:"business",name:"Business",grade9:["Summer A","EVR 1001","3","Natural sciences requirement."],grade10:["ECO 2013 (Macroeconomics) or ECO 2023 (Microeconomics)","3","General education elective."],upperTotal:22,upper:[
+   ["Annual","IB Environmental SL","4","EVR 1001 & EVR 1001L; handbook says IB score 4+ for credit."],
+   ["Annual","IB Philosophy SL","3","PHI 2010C; humanities and elective requirement; handbook says IB score 4+ for credit."],
+   ["Annual","IB History of the Americas HL","3","WHO 2030+; handbook says IB score 4+ for credit."],
+   ["Annual","IB English A: Language and Literature","3","ENC 1101; handbook says IB score 4+ for credit."],
+   ["Annual","IB Spanish: Language B or IB Portuguese: Language B","N/A or 8","Spanish is met by AP Spanish Language; Portuguese option requires 8 Portuguese elective credits and an IB score of 5+."],
+   ["Annual","IB Math Analysis and Interpretations SL","3","MAC 1105; handbook says IB score 4+ for credit."]
+  ]},
+  {id:"generic",name:"Generic",grade9:["Summer A","HUN 1201","3","Natural sciences requirement."],grade10:["DEP 2000","3","General education elective."],upperTotal:22,upper:[
+   ["Annual","IB Environmental SL","4","EVR 1001 & EVR 1001L; handbook says IB score 4+ for credit."],
+   ["Annual","IB Philosophy SL","3","PHI 2010C; humanities and elective requirement; handbook says IB score 4+ for credit."],
+   ["Annual","IB History of the Americas HL","3","WHO 2030+; handbook says IB score 4+ for credit."],
+   ["Annual","IB English A: Language and Literature","3","ENC 1101; handbook says IB score 4+ for credit."],
+   ["Annual","IB Spanish: Language B or IB Portuguese: Language B","N/A or 8","Spanish is met by AP Spanish Language; Portuguese option requires 8 Portuguese elective credits and an IB score of 5+."],
+   ["Annual","IB Math Analysis and Interpretations SL","3","MAC 1105; handbook says IB score 4+ for credit."]
+  ]}
+ ],
  studentProgramLinks:[["Samsung Solve for Tomorrow","https://www.samsung.com/us/solvefortomorrow/"]],
  communityServiceInfo:[
   ["Community service & involvement","Find local service opportunities, community events, and student-led passion projects."],
@@ -70,7 +131,14 @@ const SITE={
  testimonials:[
   {name:"A senior taking the first step",quote:"A student shared that he was unsure whether college was meant for him. After encouragement and working through the process together, he submitted his first college application.",detail:"Founder-reported student experience from the 2025–26 Silver Knight application. The student is not identified here."}
  ],
- acceptances:[],
+ acceptances:[
+  {college:"Brown University",count:1,classYear:"Class of 2026",school:"Downtown Doral Charter Upper School (DDCUS)",logo:"https://logo.clearbit.com/brown.edu"},
+  {college:"Princeton University",count:1,classYear:"Class of 2026",school:"Downtown Doral Charter Upper School (DDCUS)",logo:"https://logo.clearbit.com/princeton.edu"},
+  {college:"Florida International University",count:30,classYear:"Class of 2026",school:"Downtown Doral Charter Upper School (DDCUS)",logo:"https://logo.clearbit.com/fiu.edu"},
+  {college:"University of Miami",count:6,classYear:"Class of 2026",school:"Downtown Doral Charter Upper School (DDCUS)",logo:"https://logo.clearbit.com/miami.edu"},
+  {college:"University of Florida",count:8,classYear:"Class of 2026",school:"Downtown Doral Charter Upper School (DDCUS)",logo:"https://logo.clearbit.com/ufl.edu"},
+  {college:"Florida State University",count:6,classYear:"Class of 2026",school:"Downtown Doral Charter Upper School (DDCUS)",logo:"https://logo.clearbit.com/fsu.edu"}
+ ],
  chapterGuideEmailSubject:"Request for the CAC Chapter Starter Guide",
  chapterUpdatesEmailSubject:"CAC Chapter Progress Update"
 };

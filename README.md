@@ -14,7 +14,8 @@ Most of the content is intentionally kept in one file: `content.js`. Open it in 
 { title: "College & Career Fair", date: "October 18, 2027", time: "9:00 AM–1:00 PM", type: "COLLEGE FAIR", location: "School campus", description: "Meet college and career representatives.", signup: "https://your-signup-link.example" }
 ```
 
-- `resources`: grade 9–12 checklists, the dual-enrollment pathway, community-service photos and organization links, scholarships, and trusted resources. The community-service gallery shows past activities; verify current opportunities and eligibility with each organization.
+- `resources`: grade 9–12 checklists, community-service photos and organization links, scholarships, and trusted resources.
+- `ibGoldenScholars`, `aaSequenceCommon`, and `aaPathways`: IB Golden Scholars program information and all four AA course sequences summarized from the supplied handbook. Confirm course availability, credits, and requirements with the school/MDC counselor.
 - `generalResources` and `links`: general resource topics and trusted external links.
 - `media`: homepage and Programs & Events photo/video/Reel cards. Example entries:
 
@@ -26,10 +27,10 @@ Most of the content is intentionally kept in one file: `content.js`. Open it in 
 For Instagram, use a public Reel or post URL. YouTube embeds should use an embed URL (`https://www.youtube.com/embed/VIDEO_ID`). Direct video files can use `type: "video"` and a public `.mp4` URL. Publicly hosted images should use a direct image URL. Some platforms may restrict embedding or require visitors to accept cookies.
 
 - `testimonials`: add student experiences only with permission. Do not invent quotes; label paraphrased stories accurately.
-- `acceptances`: add confirmed college acceptances only after the student/family approves publication. Example:
+- `acceptances`: add confirmed college destinations with counts, a class year, DDCUS graduation context, and a school logo URL. The current Class of 2026 entries are displayed without student names:
 
 ```js
-{ student: "CAC Student", college: "Example University", classYear: "Class of 2028" }
+{ college: "Example University", count: 1, classYear: "Class of 2028", school: "Downtown Doral Charter Upper School (DDCUS)", logo: "https://logo.clearbit.com/example.edu" }
 ```
 
 Do not publish private student details, application information, or photos without permission.
